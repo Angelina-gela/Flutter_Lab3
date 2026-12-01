@@ -13,12 +13,18 @@ void main() {
                 Colors.blue,
                 Colors.red,
               ],
-              begin: Alignment.topCenter,    
+              begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
             ), // LinearGradient
           ), // BoxDecoration
           child: Center(
-            child: Text("Hello world!"),
+            child: Text(
+              "Hello world!",
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 32,
+              ), // TextStyle
+            ), // Text
           ), // Center
         ), // Container
       ), // Scaffold
