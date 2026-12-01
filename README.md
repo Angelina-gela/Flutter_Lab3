@@ -1,17 +1,28 @@
-# first_flutter_app
+# Flutter_Lab3
 
-A new Flutter project.
+**Автор:** Кузнецова Ангелина, группа [Твоя группа]
 
-## Getting Started
+## Описание
+Лабораторная работа №3 по Flutter. Простое приложение, которое выводит текст "Hello world!" на градиентном фоне.
 
-This project is a starting point for a Flutter application.
+## Стек
+*   Flutter 3.x
+*   Dart 3.x
+*   Платформа: Web (Chrome)
+*   IDE: VS Code
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
+![Скриншот](img/step9_Kuznetsova.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Как запустить
+1. Клонировать репозиторий
+2. Перейти в папку проекта
+3. Выполнить `flutter pub get`
+4. Запустить командой `flutter run -d chrome`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Что изучили
+- Структуру проекта Flutter.
+- Понятие виджета и дерева виджетов.
+- Основы работы с Git.
+- Инструменты разработчика (DevTools).
+- Механизмы Hot Reload и Hot Restart.
